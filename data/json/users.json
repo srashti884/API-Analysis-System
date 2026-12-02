@@ -6,8 +6,8 @@
         "name": "Jhon",
         "role": "customer",
         "avatar": "https://i.imgur.com/LDOO4Qs.jpg",
-        "creationAt": "2026-07-06T23:51:29.000Z",
-        "updatedAt": "2026-07-06T23:51:29.000Z"
+        "creationAt": "2026-07-26T09:51:03.000Z",
+        "updatedAt": "2026-07-26T09:51:03.000Z"
     },
     {
         "id": 2,
@@ -16,8 +16,8 @@
         "name": "Maria",
         "role": "customer",
         "avatar": "https://i.imgur.com/DTfowdu.jpg",
-        "creationAt": "2026-07-06T23:51:29.000Z",
-        "updatedAt": "2026-07-06T23:51:29.000Z"
+        "creationAt": "2026-07-26T09:51:03.000Z",
+        "updatedAt": "2026-07-26T09:51:03.000Z"
     },
     {
         "id": 3,
@@ -26,77 +26,37 @@
         "name": "Admin",
         "role": "admin",
         "avatar": "https://i.imgur.com/yhW6Yw1.jpg",
-        "creationAt": "2026-07-06T23:51:29.000Z",
-        "updatedAt": "2026-07-06T23:51:29.000Z"
+        "creationAt": "2026-07-26T09:51:03.000Z",
+        "updatedAt": "2026-07-26T09:51:03.000Z"
+    },
+    {
+        "id": 4,
+        "email": "eyobimpactinglife@gmail.com",
+        "password": "abc123456",
+        "name": "EYOB TESFAYE",
+        "role": "customer",
+        "avatar": "https://picsum.photos/800",
+        "creationAt": "2026-07-26T09:55:54.000Z",
+        "updatedAt": "2026-07-26T09:55:54.000Z"
     },
     {
         "id": 5,
-        "email": "ellozada@mail.com",
-        "password": "clave1234",
-        "name": "Erick",
-        "role": "customer",
-        "avatar": "https://i.imgur.com/LDOO4Qs.png",
-        "creationAt": "2026-07-07T03:03:07.000Z",
-        "updatedAt": "2026-07-07T03:03:07.000Z"
+        "email": "vikram12@gmail.com",
+        "password": "vikram123",
+        "name": "Vikram",
+        "role": "admin",
+        "avatar": "https://picsum.photoss/800",
+        "creationAt": "2026-07-26T10:05:55.000Z",
+        "updatedAt": "2026-07-26T10:05:55.000Z"
     },
     {
         "id": 6,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "Aswathy",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T05:42:48.000Z",
-        "updatedAt": "2026-07-07T05:42:48.000Z"
-    },
-    {
-        "id": 7,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "gggrrrrssd",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T07:01:55.000Z",
-        "updatedAt": "2026-07-07T07:01:55.000Z"
-    },
-    {
-        "id": 8,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "gggrrrrssd",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T07:02:53.000Z",
-        "updatedAt": "2026-07-07T07:02:53.000Z"
-    },
-    {
-        "id": 9,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "gggrrrrssd",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T07:14:27.000Z",
-        "updatedAt": "2026-07-07T07:14:27.000Z"
-    },
-    {
-        "id": 10,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "gggrrrrssd",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T07:15:36.000Z",
-        "updatedAt": "2026-07-07T07:15:36.000Z"
-    },
-    {
-        "id": 11,
-        "email": "nico@gmail.com",
-        "password": "1234",
-        "name": "gggrrrrssd",
-        "role": "customer",
-        "avatar": "https://picsum.photos/800",
-        "creationAt": "2026-07-07T07:17:18.000Z",
-        "updatedAt": "2026-07-07T07:17:18.000Z"
+        "email": "agan12@gmail.com",
+        "password": "Agan123",
+        "name": "Agan",
+        "role": "admin",
+        "avatar": "https://picsum.photoss/800",
+        "creationAt": "2026-07-26T10:07:54.000Z",
+        "updatedAt": "2026-07-26T10:07:54.000Z"
     }
 ]
